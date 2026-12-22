@@ -1,5 +1,5 @@
 ROOMSHIFT  /  Local dependencies and typefaces
-Project code and synthetic demo assets are MIT licensed. Dependency notices below refer to their respective packages.
+Project code and synthetic demo assets are MIT licensed. Rights to the case-study video remain with its owner. Dependency notices below refer to their respective packages.
 The optional reconstruction CLI uses FFmpeg and PyCOLMAP installed separately.
 
 ===============================================================

@@ -17,7 +17,7 @@ async function walk(dir){
  for(const item of (await readdir(dir,{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))){
    const path=join(dir,item.name),key=relative(source,path).replaceAll('\\','/'),ext=extname(item.name)
    if(item.isDirectory()){await walk(path);continue}
-   if(!item.isFile()||!mime[ext]||!/^((gallery|rooms|scan)\/[-a-zA-Z0-9.]+|film\.mp4)$/.test(key))continue
+   if(!item.isFile()||!mime[ext]||!/^((gallery|rooms|scan)\/[-a-zA-Z0-9.]+|case-study\/room-video\.mp4)$/.test(key))continue
    if(/^scan\/z\d+\.png$/.test(key))continue
    assets[key]=mime[ext]+','+(await readFile(path)).toString('base64')
  }

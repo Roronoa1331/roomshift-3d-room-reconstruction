@@ -60,6 +60,15 @@ try {
  assert.match((await exportFile('Download measured plan')).toString(),/<svg/)
  await button('Room scan').click()
  await desktop.locator('.scan-frame').waitFor()
+ await button('Real room video').click()
+ const walkthrough=desktop.getByRole('dialog',{name:'Original room walkthrough'}).locator('video')
+ await walkthrough.evaluate(video=>new Promise((resolve,reject)=>{
+   if(video.readyState>=1)return resolve()
+   video.addEventListener('loadedmetadata',resolve,{once:true})
+   video.addEventListener('error',reject,{once:true})
+ }))
+ assert(await walkthrough.evaluate(video=>video.duration>23&&video.duration<24))
+ await button('Close dialog').click()
  await desktop.locator('video').evaluate(video=>{
    if(video.readyState>=1)return
    return new Promise((resolve,reject)=>{

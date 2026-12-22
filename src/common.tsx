@@ -1,7 +1,7 @@
 import {useState,useEffect,useRef,type MouseEvent, type ReactNode, type CSSProperties} from 'react'
 import {Play,ChevronDown,ChevronLeft,ChevronRight,ArrowUpRight,Check,Move3D,Scan,Sun,Moon,Info,Menu,X,BookOpen,FolderHeart,HelpCircle,CircleHelp,ArrowRight,Expand,RefreshCcw} from 'lucide-react'
 import {total} from './shopping'
-import {cover,asset,filmReady} from './assets'
+import {cover} from './assets'
 import type {Page,Project} from './project'
 import {looks,ids,type Id,price,area} from './designs'
 export function Mark(){return <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true" strokeWidth="2.45" strokeLinecap="round" strokeLinejoin="round">
@@ -23,7 +23,7 @@ export function Header({p}:{p:Project}){
    </nav>
    <div className="header-actions">
     {p.page!=='home'&&<IconButton className="desktop-only" title="About & controls" onClick={()=>p.open('help')}><CircleHelp/></IconButton>}
-    {p.page==='home'||p.page==='scan'?!filmReady?<button className="film-btn" onClick={()=>p.open('help')}><BookOpen size={15}/>Guide</button>:<button className="film-btn" onClick={()=>p.open('film')}><Play size={13} fill="currentColor"/>Play film</button>:<button className="film-btn" onClick={()=>p.open('saved')}><FolderHeart size={16}/><span>Saved{p.saved.length>0?' ('+p.saved.length+')':''}</span></button>}
+    {p.page==='home'||p.page==='scan'?<button className="film-btn" onClick={()=>p.open('help')}><BookOpen size={15}/>Guide</button>:<button className="film-btn" onClick={()=>p.open('saved')}><FolderHeart size={16}/><span>Saved{p.saved.length>0?' ('+p.saved.length+')':''}</span></button>}
     <IconButton className="menu-icon" title={menu?'Close menu':'Open menu'} onClick={()=>toggle(!menu)}>{menu?<X/>:<Menu/>}</IconButton>
    </div>
    {menu&&<button aria-label="Dismiss menu" className="menu-mask" onClick={()=>toggle(false)}/>}

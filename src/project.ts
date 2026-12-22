@@ -37,7 +37,7 @@ export function useProject(){
  const start=useMemo(()=>arranged(id,edit.base??activeIdea??signatures[id]),[id,edit.base,activeIdea])
  const [selected,select]=useState<Key|null>(null)
  const [sourceKey,setSourceKey]=useState<Key|null>(null)
- const [modal,open]=useState<'film'|'saved'|'help'|'gallery'|'pano-view'|null>(null)
+ const [modal,open]=useState<'real-room'|'saved'|'help'|'gallery'|'pano-view'|null>(()=>page==='scan'&&args.get('sample')==='real'?'real-room':null)
  const [toast,setToast]=useState('')
  const timer=useRef<number>(0)
  const notify=useCallback((v:string)=>{

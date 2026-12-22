@@ -6,7 +6,7 @@ const root=resolve(dirname(fileURLToPath(import.meta.url)),'..')
 const lock=JSON.parse(await readFile(join(root,'package-lock.json'),'utf8'))
 export async function notices(){
  const lines=['ROOMSHIFT  /  Local dependencies and typefaces',
- 'Project code and synthetic demo assets are MIT licensed. Dependency notices below refer to their respective packages.',
+ 'Project code and synthetic demo assets are MIT licensed. Rights to the case-study video remain with its owner. Dependency notices below refer to their respective packages.',
  'The optional reconstruction CLI uses FFmpeg and PyCOLMAP installed separately.']
  const seen=new Set()
  for(const [path,p] of Object.entries(lock.packages)){
@@ -19,7 +19,7 @@ export async function notices(){
     seen.add(key)
     lines.push('\n'+'='.repeat(63),key,String(p.license||'See package metadata'))
     for(const file of entries.filter(n=>/^(license|licence|notice|ofl|copyright)([._-].*)?$/i.test(n))){
-        if((await stat(join(folder,file))).isFile())lines.push((await readFile(join(folder,file),'utf8')).trim())
+        if((await stat(join(folder,file))).isFile())lines.push((await readFile(join(folder,file),'utf8')).replace(/\r\n/g,'\n').trim())
     }
  }
  return lines.join('\n')+'\n'

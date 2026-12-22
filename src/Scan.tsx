@@ -230,7 +230,7 @@ function Evidence({p,study}:{p:Project,study:Survey}){
  }[mode]
  const stamp=times[selected]
  return <section className="scan-main">
-   <div className="scan-title"><h1>Room scan</h1><button className={'secondary run-scan '+(demo?'running':'')} onClick={guide} style={{'--played':guided*100+'%'} as CSSProperties}>{demo?<Pause size={16}/>:<Play size={14} fill="currentColor"/>}{demo?'Stop sequence':'Play sequence'}</button></div>
+   <div className="scan-title"><h1>Room scan</h1><div className="scan-title-actions"><button className="secondary run-scan" onClick={()=>p.open('real-room')}><Camera size={16}/>Real room video</button><button className={'secondary run-scan '+(demo?'running':'')} onClick={guide} style={{'--played':guided*100+'%'} as CSSProperties}>{demo?<Pause size={16}/>:<Play size={14} fill="currentColor"/>}{demo?'Stop sequence':'Play sequence'}</button></div></div>
    <div className="scan-grid">
    <div className="scan-media">
      <div className="scan-tabs">{phases.map(({key,name,icon:Icon})=><button key={key} aria-pressed={mode===key} onClick={()=>switchTo(key)}><Icon size={17}/><span>{name}</span></button>)}</div>

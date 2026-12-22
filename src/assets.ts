@@ -29,6 +29,5 @@ export function saveFile(data:BlobPart,name:string,type:string){
 export const cover=(id:string,view='cover')=>asset('gallery/'+id+'-'+(id!=='original'&&view==='cover'?'layout-cover':view)+'.webp')
 export const still=(id:number,prefix='f')=>asset('scan/'+prefix+String(id).padStart(3,'0')+'.jpg')
 
-/** Standalone builds may be produced before the film or second lighting pass. */
-export const filmReady=!!window.__ROOMSHIFT__&&'film.mp4' in window.__ROOMSHIFT__
+/** Alternate previews are optional. */
 export const lightReady=!window.__ROOMSHIFT__?import.meta.env.VITE_ALT_LIGHTS==='1':['original','reset','minimal','japandi','future','academia','student'].every(id=>['wide','bed','work','pano'].every(view=>'gallery/'+id+'-'+view+'-alt.webp' in window.__ROOMSHIFT__!))

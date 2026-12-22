@@ -114,9 +114,15 @@ function Gallery({p,night,setNight}:{p:Project}&LightPreview){
     </div>
  </div>
 }
-function FilmPlayer(){
- const [err,error]=useState(false)
- return err?<div className="film-error">The film could not play in this browser. <a href={asset('film.mp4')} download="ROOMSHIFT.mp4">Save the MP4</a></div>:<video src={asset('film.mp4')} aria-label="ROOMSHIFT transformation film" controls playsInline autoPlay onError={()=>error(true)}/>
+function RealRoomVideo(){
+ const source=asset('case-study/room-video.mp4')
+ return <section className="real-room-content">
+  <h2>Original room walkthrough</h2>
+  <p>The original camera path from the local ROOMSHIFT project. This public edit omits audio and masks screen and paper details.</p>
+  <video src={source} aria-label="Original room walkthrough" controls playsInline preload="metadata">
+   <a href={source}>Open the room video</a>
+  </video>
+ </section>
 }
 export function Modal({p}:{p:Project}){
  const dialog=useRef<HTMLDialogElement>(null)
@@ -127,10 +133,10 @@ export function Modal({p}:{p:Project}){
   el.showModal()
   return ()=>{el.close();document.body.style.overflow=prev;if(origin instanceof HTMLElement)origin.focus({preventScroll:true})}
  },[])
- return <dialog ref={dialog} className={'room-modal '+p.modal} aria-label={p.modal==='saved'?'Saved layouts':p.modal==='help'?'About and controls':p.modal==='film'?'Film':p.modal==='pano-view'?'360° room':'Rendered views'} onCancel={()=>p.open(null)} onClick={e=>{if(e.target===dialog.current)p.open(null)}}>
+ return <dialog ref={dialog} className={'room-modal '+p.modal} aria-label={p.modal==='saved'?'Saved layouts':p.modal==='help'?'About and controls':p.modal==='real-room'?'Original room walkthrough':p.modal==='pano-view'?'360° room':'Rendered views'} onCancel={()=>p.open(null)} onClick={e=>{if(e.target===dialog.current)p.open(null)}}>
   <div className="dlg-wrap">
     <IconButton title="Close dialog" className="close-dlg" onClick={()=>p.open(null)}><X/></IconButton>
-    {p.modal==='pano-view'?<Panorama p={p} light={light} setNight={setNight}/>:p.modal==='gallery'?<Gallery p={p} night={light??p.settings.night} setNight={setNight}/>:p.modal==='saved'?<Saved p={p}/>:p.modal==='help'?<Guide p={p}/>:<FilmPlayer/>}
+    {p.modal==='pano-view'?<Panorama p={p} light={light} setNight={setNight}/>:p.modal==='gallery'?<Gallery p={p} night={light??p.settings.night} setNight={setNight}/>:p.modal==='saved'?<Saved p={p}/>:p.modal==='help'?<Guide p={p}/>:<RealRoomVideo/>}
     {p.toast&&<div role="status" className="dlg-toast">{p.toast}</div>}
   </div>
  </dialog>

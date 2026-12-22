@@ -1,5 +1,6 @@
 {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "case-study/room-video.mp4": "b2e8b131dcd6284a8eebe087386c3edfab53af6fc9e1cbef0fd0cb618731f08e",
   "gallery/academia-bed.webp": "d1932b05935a5a0ed1d84cbfb5af942e4f97f5d728a18e43be2f407f7a108d69",
   "gallery/academia-cover.webp": "95c68c4190c9b8e83183fa7059950d97aa8013f7ac66f0a71e6508a5e583cfcc",
   "gallery/academia-layout-bed.webp": "6cb9b87d3621d3980292eab1dbcc81b6510022fd220d1f9d612a3f025f09fd7b",
@@ -97,5 +98,5 @@
   "scan/points.json": "a95a1b712568758eddc6cb1d3fad1327686222d9f7add3b32f488b3562756191",
   "scan/source.mp4": "760ff1071d906e09656279ef1770066593852fd1e3a53bf8b4c86a33392d1085",
   "scan/trajectory.json": "630b56620c92a93a497912d724ff8807bf6cea264d1df49f034d1e3682d40ef0",
-  "THIRD-PARTY.txt": "76ff2095aee96048796d2a00e85ffe58e7f1dc36b4ac978ca429539bee41b97c"
+  "THIRD-PARTY.txt": "a156ae1c5a2eb53b7f76ab98d15f5c332ff2f02c973abd61e16ac5d34924c7fb"
 }

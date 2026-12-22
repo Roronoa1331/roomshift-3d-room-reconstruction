@@ -2,9 +2,11 @@
 
 ROOMSHIFT is an open-source toolkit for inspecting a room scan, comparing furniture layouts in a browser and recovering sparse 3D geometry from a local video. The viewer and the reconstruction CLI run without an account, API key or paid service.
 
-[**Open the live demo**](https://roronoa1331.github.io/roomshift-3d-room-reconstruction/) · [Watch the original room walkthrough](https://roronoa1331.github.io/roomshift-3d-room-reconstruction/?view=scan&sample=real) · [Reconstruct a video](#reconstruct-a-video) · [Contribute](CONTRIBUTING.md)
+[**Open the original interactive demo**](https://roronoa1331.github.io/roomshift-3d-room-reconstruction/original/) · [Synthetic developer demo](https://roronoa1331.github.io/roomshift-3d-room-reconstruction/) · [Reconstruct a video](#reconstruct-a-video) · [Contribute](CONTRIBUTING.md)
 
-![ROOMSHIFT browser demo showing the procedural room and layout controls](docs/demo.jpg)
+![The original ROOMSHIFT studio with the reconstructed room and its style presets](docs/original-demo.jpg)
+
+The original demo keeps the local ROOMSHIFT interface, reconstructed room, six redesigns, floor plans, gallery, 360° views and transformation film. The public footage and sampled source frames have screen and paper details covered. The room recording omits microphone audio. The film retains its original synthesized score.
 
 ## What you can do
 
@@ -27,9 +29,9 @@ npm ci
 npm run dev
 ```
 
-Open [127.0.0.1:5178](http://127.0.0.1:5178/). For a production build, run `npm run build` followed by `npm run preview` and open the address printed by Vite. The output in `dist/` can be served by a static web server, including from a subdirectory.
+Open [the original demo](http://127.0.0.1:5178/original/) or [the synthetic developer app](http://127.0.0.1:5178/). For a production build, run `npm run build` followed by `npm run preview` and open the address printed by Vite. The output in `dist/` can be served by a static web server, including from a subdirectory.
 
-To package the app as a single HTML file, run `npm run portable` and open `standalone/ROOMSHIFT.html`. The browser uses its own storage for layouts. Export JSON to move layouts between browsers or between the hosted and local app. Retailer searches open external sites when selected.
+To package the original demo as a single HTML file, run `npm run portable:original` and open `standalone/ROOMSHIFT-Original.html`. Use `npm run portable` for the synthetic developer app. The browser uses its own storage for layouts. Export JSON to move layouts between browsers or between the hosted and local app. Retailer searches open external sites when selected.
 
 ## Reconstruct a video
 
@@ -61,7 +63,8 @@ Monocular reconstruction recovers geometry up to an arbitrary scale, rotation an
 
 | Location | Purpose |
 | --- | --- |
-| `src/` | React UI, Three.js studio, layout state, geometry and exports |
+| `src/` | Synthetic React and Three.js studio, layout state, geometry and exports |
+| `original/` | Original ROOMSHIFT viewer and its Vite build |
 | `modeling/`, `demo/` | Procedural room, synthetic camera renderer and asset manifest |
 | `public/` | Generated viewer assets and third-party notices |
 | `tools/` | Optional local reconstruction CLI |
@@ -78,4 +81,4 @@ The demo assets are included in the checkout. To regenerate the synthetic assets
 
 ## License
 
-Project code and synthetic demo assets are released under the [MIT License](LICENSE). Rights to the original room video remain with its owner. It is published with permission as a project demonstration. Dependencies and fonts retain their own terms. See [third-party notices](public/THIRD-PARTY.txt).
+Project code and synthetic demo assets are released under the [MIT License](LICENSE). The original room video, original room-specific models, and their rendered images and film are owner-authorized case study media. Rights to those assets remain with their owner. The original viewer's source code is under MIT. Dependencies and fonts retain their own terms. See [third-party notices](public/THIRD-PARTY.txt).

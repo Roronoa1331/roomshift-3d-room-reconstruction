@@ -1,0 +1,1471 @@
+{
+ "axes": "Metres, Y up, X right facing window, Z from room-side sill plane toward entry. Origin at left floor/window-wall junction. Absolute scale assumed.",
+ "width": 1280,
+ "height": 720,
+ "principalPoint": [
+  640,
+  360
+ ],
+ "components": [
+  {
+   "component": "room",
+   "registered": 43,
+   "points": 1679,
+   "retained": 1475,
+   "meanReprojectionErrorPx": 0.919,
+   "focalPx": 725.198,
+   "radialK1": -0.0177418
+  },
+  {
+   "component": "workstation",
+   "registered": 18,
+   "points": 570,
+   "retained": 515,
+   "meanReprojectionErrorPx": 1.106,
+   "focalPx": 751.854,
+   "radialK1": -0.0048488
+  }
+ ],
+ "cameras": [
+  {
+   "frame": 7,
+   "time": 0.232933,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.27532,
+    1.95425,
+    4.94761
+   ],
+   "forward": [
+    -0.110481,
+    0.531809,
+    -0.839627
+   ],
+   "up": [
+    0.052955,
+    0.846748,
+    0.529352
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 17,
+   "time": 0.566156,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.29466,
+    2.03756,
+    4.91618
+   ],
+   "forward": [
+    -0.086473,
+    0.334279,
+    -0.938499
+   ],
+   "up": [
+    0.000182,
+    0.942033,
+    0.335521
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 26,
+   "time": 0.866056,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.26495,
+    2.02894,
+    4.92712
+   ],
+   "forward": [
+    -0.070548,
+    0.14475,
+    -0.98695
+   ],
+   "up": [
+    -0.026628,
+    0.988789,
+    0.146923
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 29,
+   "time": 0.966022,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.27083,
+    2.01287,
+    4.92428
+   ],
+   "forward": [
+    -0.068449,
+    0.06585,
+    -0.995479
+   ],
+   "up": [
+    -0.037098,
+    0.996961,
+    0.068499
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 36,
+   "time": 1.232711,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.26101,
+    1.99835,
+    4.93489
+   ],
+   "forward": [
+    -0.0585,
+    -0.113157,
+    -0.991853
+   ],
+   "up": [
+    -0.061254,
+    0.99209,
+    -0.109571
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 50,
+   "time": 1.699078,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.21844,
+    1.99442,
+    4.98703
+   ],
+   "forward": [
+    -0.033691,
+    -0.457456,
+    -0.888594
+   ],
+   "up": [
+    -0.09869,
+    0.886276,
+    -0.452521
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 55,
+   "time": 1.865833,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.22755,
+    1.96448,
+    4.95134
+   ],
+   "forward": [
+    -0.050748,
+    -0.546518,
+    -0.835908
+   ],
+   "up": [
+    -0.113737,
+    0.834704,
+    -0.538826
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 69,
+   "time": 2.332633,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.23094,
+    2.01917,
+    4.94781
+   ],
+   "forward": [
+    -0.039055,
+    -0.748915,
+    -0.661514
+   ],
+   "up": [
+    -0.153631,
+    0.658648,
+    -0.7366
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 98,
+   "time": 3.298656,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.21641,
+    1.94681,
+    4.81492
+   ],
+   "forward": [
+    -0.068486,
+    0.009443,
+    -0.997607
+   ],
+   "up": [
+    -0.044318,
+    0.998939,
+    0.012498
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 99,
+   "time": 3.331978,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.22183,
+    1.94257,
+    4.78402
+   ],
+   "forward": [
+    -0.067309,
+    0.014033,
+    -0.997633
+   ],
+   "up": [
+    -0.042669,
+    0.998946,
+    0.01693
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 110,
+   "time": 3.698522,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.23305,
+    1.92412,
+    4.64821
+   ],
+   "forward": [
+    -0.039181,
+    0.023391,
+    -0.998958
+   ],
+   "up": [
+    -0.060251,
+    0.997852,
+    0.025728
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 125,
+   "time": 4.198389,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.24478,
+    1.9312,
+    4.43649
+   ],
+   "forward": [
+    -0.043835,
+    0.031361,
+    -0.998546
+   ],
+   "up": [
+    -0.08754,
+    0.995542,
+    0.035109
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 126,
+   "time": 4.231711,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.25218,
+    1.92293,
+    4.41979
+   ],
+   "forward": [
+    -0.049945,
+    0.031893,
+    -0.998243
+   ],
+   "up": [
+    -0.090853,
+    0.995201,
+    0.036342
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 137,
+   "time": 4.598256,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.1978,
+    1.93454,
+    4.21196
+   ],
+   "forward": [
+    -0.082584,
+    0.027151,
+    -0.996214
+   ],
+   "up": [
+    -0.068087,
+    0.997139,
+    0.03282
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 148,
+   "time": 4.965111,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.16663,
+    1.93206,
+    4.02369
+   ],
+   "forward": [
+    -0.132649,
+    0.035182,
+    -0.990538
+   ],
+   "up": [
+    -0.023622,
+    0.998974,
+    0.038645
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 161,
+   "time": 5.398011,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.15853,
+    1.95669,
+    3.79623
+   ],
+   "forward": [
+    -0.396533,
+    0.12159,
+    -0.909933
+   ],
+   "up": [
+    -0.008363,
+    0.99067,
+    0.136022
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 168,
+   "time": 5.631267,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.16763,
+    1.96607,
+    3.67508
+   ],
+   "forward": [
+    -0.527469,
+    0.14568,
+    -0.836991
+   ],
+   "up": [
+    -4e-06,
+    0.985188,
+    0.171476
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 173,
+   "time": 5.797878,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.15474,
+    1.95807,
+    3.58433
+   ],
+   "forward": [
+    -0.584451,
+    0.142643,
+    -0.798793
+   ],
+   "up": [
+    0.001677,
+    0.984638,
+    0.174603
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 183,
+   "time": 6.1311,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.10161,
+    1.97337,
+    3.4396
+   ],
+   "forward": [
+    -0.647812,
+    0.135877,
+    -0.749584
+   ],
+   "up": [
+    0.012968,
+    0.985789,
+    0.167487
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 196,
+   "time": 6.564289,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.0771,
+    1.94464,
+    3.34997
+   ],
+   "forward": [
+    -0.797759,
+    -0.066636,
+    -0.599284
+   ],
+   "up": [
+    -0.140646,
+    0.987024,
+    0.077475
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 198,
+   "time": 6.630989,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.08198,
+    1.95017,
+    3.33764
+   ],
+   "forward": [
+    -0.820171,
+    -0.083783,
+    -0.565951
+   ],
+   "up": [
+    -0.14389,
+    0.98763,
+    0.062316
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 207,
+   "time": 6.930789,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.09657,
+    1.89152,
+    3.30728
+   ],
+   "forward": [
+    -0.822387,
+    -0.276367,
+    -0.497293
+   ],
+   "up": [
+    -0.306119,
+    0.951723,
+    -0.022675
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 217,
+   "time": 7.264122,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.07246,
+    1.86291,
+    3.29983
+   ],
+   "forward": [
+    -0.733864,
+    -0.479479,
+    -0.48119
+   ],
+   "up": [
+    -0.489046,
+    0.864558,
+    -0.115639
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 225,
+   "time": 7.530711,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.06151,
+    1.84992,
+    3.29226
+   ],
+   "forward": [
+    -0.630652,
+    -0.632567,
+    -0.449596
+   ],
+   "up": [
+    -0.622419,
+    0.758302,
+    -0.193835
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 241,
+   "time": 8.063878,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.09597,
+    1.81963,
+    3.20138
+   ],
+   "forward": [
+    -0.154217,
+    -0.683968,
+    -0.713025
+   ],
+   "up": [
+    -0.61397,
+    0.631752,
+    -0.473213
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 244,
+   "time": 8.163844,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.11072,
+    1.80849,
+    3.18917
+   ],
+   "forward": [
+    -0.061597,
+    -0.68398,
+    -0.726896
+   ],
+   "up": [
+    -0.55491,
+    0.628817,
+    -0.544669
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 257,
+   "time": 8.597033,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.19778,
+    1.79825,
+    3.17454
+   ],
+   "forward": [
+    0.32087,
+    -0.670649,
+    -0.668784
+   ],
+   "up": [
+    -0.086509,
+    0.682417,
+    -0.725826
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 265,
+   "time": 8.863611,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.29688,
+    1.78791,
+    3.27043
+   ],
+   "forward": [
+    0.487604,
+    -0.715221,
+    -0.500701
+   ],
+   "up": [
+    0.27318,
+    0.669688,
+    -0.690573
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 323,
+   "time": 10.829822,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.16174,
+    1.87061,
+    3.13786
+   ],
+   "forward": [
+    0.228334,
+    0.306627,
+    -0.924037
+   ],
+   "up": [
+    -0.219372,
+    0.940906,
+    0.258017
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 327,
+   "time": 10.963033,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.16169,
+    1.85809,
+    3.10251
+   ],
+   "forward": [
+    0.211136,
+    0.211598,
+    -0.954279
+   ],
+   "up": [
+    -0.162252,
+    0.97033,
+    0.179259
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 341,
+   "time": 11.429544,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.16955,
+    1.78829,
+    3.04396
+   ],
+   "forward": [
+    0.062875,
+    -0.080367,
+    -0.99478
+   ],
+   "up": [
+    -0.134912,
+    0.986919,
+    -0.088259
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 343,
+   "time": 11.496189,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.1639,
+    1.76119,
+    3.05222
+   ],
+   "forward": [
+    0.054047,
+    -0.09146,
+    -0.994341
+   ],
+   "up": [
+    -0.141383,
+    0.985063,
+    -0.098291
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 358,
+   "time": 11.996022,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    2.10023,
+    1.69436,
+    2.91453
+   ],
+   "forward": [
+    -0.096078,
+    -0.329041,
+    -0.939415
+   ],
+   "up": [
+    -0.142736,
+    0.938582,
+    -0.314151
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 360,
+   "time": 12.062667,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    2.07751,
+    1.70204,
+    2.89897
+   ],
+   "forward": [
+    -0.116208,
+    -0.338591,
+    -0.93373
+   ],
+   "up": [
+    -0.140956,
+    0.936206,
+    -0.321946
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 373,
+   "time": 12.495978,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.88263,
+    1.68998,
+    2.65943
+   ],
+   "forward": [
+    -0.287,
+    -0.351526,
+    -0.891101
+   ],
+   "up": [
+    -0.101438,
+    0.936157,
+    -0.33663
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 383,
+   "time": 12.829167,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    1.79182,
+    1.70655,
+    2.46702
+   ],
+   "forward": [
+    -0.22859,
+    -0.191751,
+    -0.954452
+   ],
+   "up": [
+    -0.072806,
+    0.981032,
+    -0.179654
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 391,
+   "time": 13.095633,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.75165,
+    1.74139,
+    2.28674
+   ],
+   "forward": [
+    -0.233388,
+    0.028787,
+    -0.971958
+   ],
+   "up": [
+    -0.040415,
+    0.998411,
+    0.039275
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 400,
+   "time": 13.395622,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.6589,
+    1.78739,
+    2.12127
+   ],
+   "forward": [
+    -0.324466,
+    0.211632,
+    -0.921919
+   ],
+   "up": [
+    0.019105,
+    0.975917,
+    0.217304
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 430,
+   "time": 14.395278,
+   "component": "workstation",
+   "fit": "SfM",
+   "position": [
+    1.53453,
+    1.678,
+    1.7266
+   ],
+   "forward": [
+    0.759346,
+    0.094614,
+    -0.643772
+   ],
+   "up": [
+    -0.112818,
+    0.993531,
+    0.012946
+   ],
+   "focalPx": 751.854,
+   "radialK1": -0.0048488,
+   "verticalFovDeg": 51.1717
+  },
+  {
+   "frame": 439,
+   "time": 14.695222,
+   "component": "workstation",
+   "fit": "SfM",
+   "position": [
+    1.54813,
+    1.64079,
+    1.62808
+   ],
+   "forward": [
+    0.780658,
+    -0.202793,
+    -0.591142
+   ],
+   "up": [
+    0.124718,
+    0.977415,
+    -0.170603
+   ],
+   "focalPx": 751.854,
+   "radialK1": -0.0048488,
+   "verticalFovDeg": 51.1717
+  },
+  {
+   "frame": 449,
+   "time": 15.028444,
+   "component": "workstation",
+   "fit": "SfM",
+   "position": [
+    1.51288,
+    1.60836,
+    1.56565
+   ],
+   "forward": [
+    0.799101,
+    -0.353604,
+    -0.486211
+   ],
+   "up": [
+    0.258915,
+    0.932312,
+    -0.252503
+   ],
+   "focalPx": 751.854,
+   "radialK1": -0.0048488,
+   "verticalFovDeg": 51.1717
+  },
+  {
+   "frame": 450,
+   "time": 15.061767,
+   "component": "workstation",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.51013,
+    1.61174,
+    1.55465
+   ],
+   "forward": [
+    0.79354,
+    -0.370385,
+    -0.482813
+   ],
+   "up": [
+    0.275486,
+    0.926124,
+    -0.257684
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 465,
+   "time": 15.5616,
+   "component": "workstation",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.46437,
+    1.54123,
+    1.50831
+   ],
+   "forward": [
+    0.830457,
+    -0.464085,
+    -0.308167
+   ],
+   "up": [
+    0.387454,
+    0.878637,
+    -0.279063
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 468,
+   "time": 15.661567,
+   "component": "workstation",
+   "fit": "SfM",
+   "position": [
+    1.46887,
+    1.54696,
+    1.51283
+   ],
+   "forward": [
+    0.846943,
+    -0.467219,
+    -0.253759
+   ],
+   "up": [
+    0.398664,
+    0.873841,
+    -0.278331
+   ],
+   "focalPx": 751.854,
+   "radialK1": -0.0048488,
+   "verticalFovDeg": 51.1717
+  },
+  {
+   "frame": 490,
+   "time": 16.428011,
+   "component": "workstation",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.45798,
+    1.65067,
+    1.74115
+   ],
+   "forward": [
+    0.880856,
+    -0.071882,
+    0.467894
+   ],
+   "up": [
+    0.090139,
+    0.995789,
+    -0.016713
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 512,
+   "time": 17.161244,
+   "component": "workstation",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.48881,
+    1.60625,
+    1.65067
+   ],
+   "forward": [
+    0.912638,
+    -0.3696,
+    0.174607
+   ],
+   "up": [
+    0.376983,
+    0.926167,
+    -0.009951
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 521,
+   "time": 17.461133,
+   "component": "workstation",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.51271,
+    1.55296,
+    1.63749
+   ],
+   "forward": [
+    0.842598,
+    -0.521008,
+    0.136306
+   ],
+   "up": [
+    0.53009,
+    0.847036,
+    -0.03918
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 524,
+   "time": 17.560933,
+   "component": "workstation",
+   "fit": "SfM",
+   "position": [
+    1.5167,
+    1.54076,
+    1.63338
+   ],
+   "forward": [
+    0.813616,
+    -0.569178,
+    0.118594
+   ],
+   "up": [
+    0.57763,
+    0.81454,
+    -0.053551
+   ],
+   "focalPx": 751.854,
+   "radialK1": -0.0048488,
+   "verticalFovDeg": 51.1717
+  },
+  {
+   "frame": 531,
+   "time": 17.794289,
+   "component": "workstation",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.53988,
+    1.4942,
+    1.6104
+   ],
+   "forward": [
+    0.722406,
+    -0.6888,
+    0.060701
+   ],
+   "up": [
+    0.691289,
+    0.717424,
+    -0.086152
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 547,
+   "time": 18.327456,
+   "component": "workstation",
+   "fit": "SfM",
+   "position": [
+    1.51645,
+    1.43604,
+    1.4877
+   ],
+   "forward": [
+    0.512895,
+    -0.801005,
+    -0.308755
+   ],
+   "up": [
+    0.676697,
+    0.598557,
+    -0.428732
+   ],
+   "focalPx": 751.854,
+   "radialK1": -0.0048488,
+   "verticalFovDeg": 51.1717
+  },
+  {
+   "frame": 554,
+   "time": 18.5608,
+   "component": "workstation",
+   "fit": "SfM",
+   "position": [
+    1.50376,
+    1.42882,
+    1.43318
+   ],
+   "forward": [
+    0.446498,
+    -0.810752,
+    -0.378577
+   ],
+   "up": [
+    0.577466,
+    0.584283,
+    -0.570217
+   ],
+   "focalPx": 751.854,
+   "radialK1": -0.0048488,
+   "verticalFovDeg": 51.1717
+  },
+  {
+   "frame": 559,
+   "time": 18.727322,
+   "component": "workstation",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.49596,
+    1.37819,
+    1.38112
+   ],
+   "forward": [
+    0.436661,
+    -0.798943,
+    -0.413542
+   ],
+   "up": [
+    0.522231,
+    0.599414,
+    -0.606612
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 567,
+   "time": 18.994089,
+   "component": "workstation",
+   "fit": "SfM",
+   "position": [
+    1.51127,
+    1.16806,
+    1.27968
+   ],
+   "forward": [
+    0.483111,
+    -0.755153,
+    -0.443112
+   ],
+   "up": [
+    0.456609,
+    0.649118,
+    -0.608403
+   ],
+   "focalPx": 751.854,
+   "radialK1": -0.0048488,
+   "verticalFovDeg": 51.1717
+  },
+  {
+   "frame": 628,
+   "time": 21.026744,
+   "component": "workstation",
+   "fit": "SfM",
+   "position": [
+    1.71263,
+    1.52898,
+    1.23169
+   ],
+   "forward": [
+    0.875032,
+    0.055356,
+    -0.48089
+   ],
+   "up": [
+    -0.053436,
+    0.998414,
+    0.017697
+   ],
+   "focalPx": 751.854,
+   "radialK1": -0.0048488,
+   "verticalFovDeg": 51.1717
+  },
+  {
+   "frame": 638,
+   "time": 21.359856,
+   "component": "workstation",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.65099,
+    1.62136,
+    1.31529
+   ],
+   "forward": [
+    0.871965,
+    0.125301,
+    -0.473262
+   ],
+   "up": [
+    -0.108744,
+    0.992115,
+    0.062317
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 639,
+   "time": 21.393244,
+   "component": "workstation",
+   "fit": "SfM",
+   "position": [
+    1.66786,
+    1.61263,
+    1.31277
+   ],
+   "forward": [
+    0.87295,
+    0.126809,
+    -0.47104
+   ],
+   "up": [
+    -0.110401,
+    0.991924,
+    0.062438
+   ],
+   "focalPx": 751.854,
+   "radialK1": -0.0048488,
+   "verticalFovDeg": 51.1717
+  },
+  {
+   "frame": 682,
+   "time": 22.826133,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.34628,
+    1.78583,
+    1.34598
+   ],
+   "forward": [
+    -0.13133,
+    0.066914,
+    -0.989078
+   ],
+   "up": [
+    -0.006989,
+    0.997632,
+    0.068421
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 692,
+   "time": 23.159356,
+   "component": "room",
+   "fit": "SfM",
+   "position": [
+    1.34678,
+    1.65467,
+    1.41545
+   ],
+   "forward": [
+    -0.123613,
+    -0.113073,
+    -0.985867
+   ],
+   "up": [
+    -0.036413,
+    0.993335,
+    -0.109363
+   ],
+   "focalPx": 725.198,
+   "radialK1": -0.0177418,
+   "verticalFovDeg": 52.8011
+  },
+  {
+   "frame": 693,
+   "time": 23.192678,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.33501,
+    1.63598,
+    1.42162
+   ],
+   "forward": [
+    -0.123031,
+    -0.118411,
+    -0.985313
+   ],
+   "up": [
+    -0.042902,
+    0.992563,
+    -0.113925
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  },
+  {
+   "frame": 702,
+   "time": 23.492622,
+   "component": "room",
+   "fit": "SfM + landmarks",
+   "position": [
+    1.35128,
+    1.55701,
+    1.52615
+   ],
+   "forward": [
+    -0.025807,
+    -0.262443,
+    -0.964602
+   ],
+   "up": [
+    -0.048251,
+    0.964126,
+    -0.261022
+   ],
+   "focalPx": 734.615,
+   "radialK1": -0.0382692,
+   "verticalFovDeg": 52.2145
+  }
+ ]
+}

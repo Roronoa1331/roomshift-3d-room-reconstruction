@@ -12,7 +12,7 @@ The default settings sample four frames per second and stop at 120 frames. Incre
 
 `summary.json` reports the sample rate, sampled frame count and each component's registered frame and point counts. Each component contains standard COLMAP text files and a colored `points.ply` cloud. Components are ordered by registered view count and then point count. Load `points.ply` in a point-cloud viewer or open the text models in COLMAP. Multiple components have independent coordinate frames. Estimate a similarity transform with common landmarks and a measured reference before combining them or measuring in metres.
 
-The published browser scan is an independent synthetic teaching fixture. Its camera poses, object bounds and depth derive from the known procedural scene. The local CLI uses image matches to recover the sparse geometry. Dense surfaces, floor plans and furniture need a separate modeling step.
+The synthetic browser scan is a teaching fixture. The original demo includes the precomputed survey and procedural scenes from the original room project. Its camera poses, object bounds and depth derive from the known procedural scene. The local CLI uses image matches to recover the sparse geometry. Dense surfaces, floor plans and furniture need a separate modeling step.
 
 ## Troubleshooting
 

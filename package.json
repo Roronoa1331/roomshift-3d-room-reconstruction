@@ -1,6 +1,6 @@
 {
   "name": "roomshift-3d-room-reconstruction",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Local-first 3D room reconstruction toolkit and browser floor planner",
   "scripts": {
     "test": "npm run verify:assets && tsx scripts/layoutTests.ts",
@@ -8,12 +8,14 @@
     "portable": "npm run verify:assets && node scripts/portable.mjs",
     "models": "tsx scripts/build-scenes.ts",
     "dev": "vite --host 127.0.0.1",
-    "build": "npm run verify:assets && npm run check && vite build",
+    "build": "npm run verify:assets && npm run check && vite build && npm run build:original",
     "preview": "vite preview --host 127.0.0.1",
     "demo": "npm run models && node scripts/generate-demo.mjs && npm run notices && node scripts/assets-manifest.mjs --record",
     "test:browser": "node scripts/smoke.mjs",
     "notices": "node scripts/licenses.mjs",
-    "verify:assets": "node scripts/assets-manifest.mjs"
+    "verify:assets": "node scripts/assets-manifest.mjs",
+    "build:original": "vite build --config original/vite.config.ts",
+    "portable:original": "npm run verify:assets && node scripts/portable.mjs --original"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",

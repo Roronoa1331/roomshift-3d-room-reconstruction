@@ -1,0 +1,401 @@
+{
+ "width": 1280,
+ "height": 720,
+ "models": {
+  "detr": "detr_predictions.json",
+  "yolox": "predictions.json",
+  "yolox-bgr": "predictions_bgr.json"
+ },
+ "description": "Visually reviewed local detector subset. Coordinates and scores are original model outputs. Human-readable names use scene context. Scores are uncalibrated.",
+ "boxes": {
+  "35": [
+   {
+    "label": "Chair",
+    "box": [
+     494,
+     455,
+     620,
+     642
+    ],
+    "model": "detr",
+    "sourceIndex": 1,
+    "modelLabel": "chair",
+    "score": 0.97519,
+    "annotationIoU": 0.7975,
+    "note": "Partial high-back gaming chair"
+   },
+   {
+    "label": "Fridge",
+    "box": [
+     654,
+     487,
+     818,
+     715
+    ],
+    "model": "detr",
+    "sourceIndex": 2,
+    "modelLabel": "refrigerator",
+    "score": 0.96542,
+    "annotationIoU": 0.0,
+    "note": "Lower portion extends outside the frame"
+   }
+  ],
+  "70": [],
+  "110": [
+   {
+    "label": "Fridge",
+    "box": [
+     647,
+     610,
+     829,
+     713
+    ],
+    "model": "detr",
+    "sourceIndex": 1,
+    "modelLabel": "refrigerator",
+    "score": 0.98516,
+    "annotationIoU": 0.7393,
+    "note": "Upper portion visible"
+   },
+   {
+    "label": "Tree",
+    "box": [
+     418,
+     432,
+     491,
+     567
+    ],
+    "model": "detr",
+    "sourceIndex": 4,
+    "modelLabel": "potted plant",
+    "score": 0.72714,
+    "annotationIoU": 0.0,
+    "note": "Decorated tabletop tree, not evidence of a live plant"
+   }
+  ],
+  "137": [
+   {
+    "label": "Tree",
+    "box": [
+     436,
+     441,
+     516,
+     597
+    ],
+    "model": "detr",
+    "sourceIndex": 3,
+    "modelLabel": "potted plant",
+    "score": 0.82372,
+    "annotationIoU": 0.7293,
+    "note": "Decorated tabletop tree"
+   }
+  ],
+  "182": [],
+  "225": [
+   {
+    "label": "Bed",
+    "box": [
+     192,
+     147,
+     950,
+     625
+    ],
+    "model": "yolox",
+    "sourceIndex": 1,
+    "modelLabel": "bed",
+    "score": 0.65251,
+    "annotationIoU": 0.939,
+    "note": "Includes headboard and bedding"
+   }
+  ],
+  "255": [],
+  "344": [],
+  "360": [
+   {
+    "label": "Bed",
+    "box": [
+     0,
+     352,
+     400,
+     710
+    ],
+    "model": "detr",
+    "sourceIndex": 0,
+    "modelLabel": "bed",
+    "score": 0.98845,
+    "annotationIoU": 0.9159,
+    "note": "Foot of bed"
+   },
+   {
+    "label": "Chair",
+    "box": [
+     450,
+     363,
+     676,
+     656
+    ],
+    "model": "detr",
+    "sourceIndex": 1,
+    "modelLabel": "chair",
+    "score": 0.98472,
+    "annotationIoU": 0.6552,
+    "note": "Base and seat. Headrest extends above this box."
+   },
+   {
+    "label": "TV",
+    "box": [
+     1060,
+     133,
+     1279,
+     543
+    ],
+    "model": "yolox",
+    "sourceIndex": 4,
+    "modelLabel": "tv",
+    "score": 0.34029,
+    "annotationIoU": 0.8927,
+    "note": "Partial wall display, corroborated by the adjacent view"
+   }
+  ],
+  "400": [],
+  "465": [
+   {
+    "label": "Monitor",
+    "box": [
+     308,
+     198,
+     623,
+     496
+    ],
+    "model": "yolox-bgr",
+    "sourceIndex": 1,
+    "modelLabel": "tv",
+    "score": 0.72508,
+    "annotationIoU": 0.8923,
+    "note": "Computer display on the desk"
+   },
+   {
+    "label": "Mouse",
+    "box": [
+     482,
+     643,
+     589,
+     702
+    ],
+    "model": "detr",
+    "sourceIndex": 0,
+    "modelLabel": "mouse",
+    "score": 0.99741,
+    "annotationIoU": 0.0,
+    "note": "Pale pink mouse on the tray"
+   },
+   {
+    "label": "Cup",
+    "box": [
+     598,
+     214,
+     664,
+     300
+    ],
+    "model": "detr",
+    "sourceIndex": 2,
+    "modelLabel": "cup",
+    "score": 0.93597,
+    "annotationIoU": 0.0,
+    "note": "White cup on shelf"
+   },
+   {
+    "label": "Keyboard",
+    "box": [
+     278,
+     505,
+     511,
+     667
+    ],
+    "model": "yolox",
+    "sourceIndex": 3,
+    "modelLabel": "keyboard",
+    "score": 0.33563,
+    "annotationIoU": 0.0,
+    "note": "Gray and orange mechanical keyboard"
+   }
+  ],
+  "489": [
+   {
+    "label": "Bottle",
+    "box": [
+     428,
+     467,
+     484,
+     611
+    ],
+    "model": "detr",
+    "sourceIndex": 0,
+    "modelLabel": "bottle",
+    "score": 0.96668,
+    "annotationIoU": 0.0,
+    "note": "Dark glass bottle on the fridge"
+   },
+   {
+    "label": "TV",
+    "box": [
+     26,
+     206,
+     586,
+     525
+    ],
+    "model": "detr",
+    "sourceIndex": 2,
+    "modelLabel": "tv",
+    "score": 0.89952,
+    "annotationIoU": 0.9369,
+    "note": "Wall-mounted display"
+   }
+  ],
+  "524": [
+   {
+    "label": "Fridge",
+    "box": [
+     608,
+     147,
+     1134,
+     707
+    ],
+    "model": "detr",
+    "sourceIndex": 2,
+    "modelLabel": "refrigerator",
+    "score": 0.56802,
+    "annotationIoU": 0.8902,
+    "note": "Two-door compact fridge"
+   },
+   {
+    "label": "Bottle",
+    "box": [
+     403,
+     533,
+     476,
+     680
+    ],
+    "model": "detr",
+    "sourceIndex": 1,
+    "modelLabel": "bottle",
+    "score": 0.91919,
+    "annotationIoU": 0.0,
+    "note": "Clear bottle near floor bin"
+   },
+   {
+    "label": "Bottle",
+    "box": [
+     796,
+     45,
+     864,
+     198
+    ],
+    "model": "yolox",
+    "sourceIndex": 0,
+    "modelLabel": "bottle",
+    "score": 0.82801,
+    "annotationIoU": 0.6637,
+    "note": "Dark bottle on fridge"
+   },
+   {
+    "label": "Mouse",
+    "box": [
+     109,
+     582,
+     226,
+     698
+    ],
+    "model": "yolox-bgr",
+    "sourceIndex": 1,
+    "modelLabel": "mouse",
+    "score": 0.62459,
+    "annotationIoU": 0.0,
+    "note": "Pink mouse near lower-left edge"
+   }
+  ],
+  "552": [
+   {
+    "label": "Chair",
+    "box": [
+     0,
+     140,
+     564,
+     698
+    ],
+    "model": "detr",
+    "sourceIndex": 1,
+    "modelLabel": "chair",
+    "score": 0.60619,
+    "annotationIoU": 0.9123,
+    "note": "Partial chair and armrest"
+   }
+  ],
+  "570": [
+   {
+    "label": "Mouse",
+    "box": [
+     926,
+     294,
+     1109,
+     379
+    ],
+    "model": "detr",
+    "sourceIndex": 0,
+    "modelLabel": "mouse",
+    "score": 0.99548,
+    "annotationIoU": 0.7643,
+    "note": "Pale pink mouse on keyboard tray"
+   }
+  ],
+  "643": [
+   {
+    "label": "Pouch",
+    "box": [
+     429,
+     512,
+     607,
+     614
+    ],
+    "model": "detr",
+    "sourceIndex": 0,
+    "modelLabel": "handbag",
+    "score": 0.94605,
+    "annotationIoU": 0.9027,
+    "note": "Small dark zip pouch on shelf, exact type unclear"
+   }
+  ],
+  "703": [
+   {
+    "label": "Chair",
+    "box": [
+     493,
+     437,
+     774,
+     710
+    ],
+    "model": "detr",
+    "sourceIndex": 2,
+    "modelLabel": "chair",
+    "score": 0.9151,
+    "annotationIoU": 0.6607,
+    "note": "Top portion of chair"
+   },
+   {
+    "label": "Tree",
+    "box": [
+     389,
+     184,
+     563,
+     536
+    ],
+    "model": "detr",
+    "sourceIndex": 3,
+    "modelLabel": "potted plant",
+    "score": 0.74298,
+    "annotationIoU": 0.7597,
+    "note": "Decorated tabletop tree"
+   }
+  ]
+ }
+}

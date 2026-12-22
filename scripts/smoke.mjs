@@ -92,8 +92,32 @@ try {
  for(const img of await mobile.locator('img').all()){
    await img.evaluate(node=>node.decode())
  }
+ const original=await browser.newPage({viewport:{width:1440,height:900}})
+ original.setDefaultTimeout(25000)
+ await monitor(original)
+ const originalButton=(name)=>original.getByRole('button',{name,exact:true}).filter({visible:true}).first()
+ await original.goto(base+'original/')
+ await original.locator('.stage.is-ready').waitFor()
+ await original.getByRole('heading',{name:/Your room/}).waitFor()
+ if(process.env.ROOMSHIFT_SCREENSHOT){
+   await original.screenshot({path:'docs/original-demo.jpg',quality:88})
+ }
+ await originalButton('Layout ideas').click()
+ assert.equal(await original.locator('.idea-option').count(),7)
+ await originalButton('Room scan').click()
+ await original.locator('.scan-frame').waitFor()
+ await original.waitForFunction(()=>document.querySelector('.scan-frame video')?.readyState>=1)
+ assert.equal(await original.locator('.film-rail img').count(),17)
+ await originalButton('Alignment').click()
+ await original.locator('.stage.is-ready').waitFor()
+ await originalButton('Floor plan').click()
+ await original.locator('.drawing').waitFor()
+ await originalButton('Overview').click()
+ await originalButton('Play film').click()
+ await original.waitForFunction(()=>document.querySelector('dialog video')?.readyState>=1)
+ assert(await original.locator('dialog video').evaluate(video=>Math.abs(video.duration-35)<.1))
  assert.deepEqual(errors,[])
- console.log('Passed desktop and mobile browser checks, offline requests and SVG/JSON/GLB exports')
+ console.log('Passed original and synthetic desktop studios, mobile plan, scan, film and SVG/JSON/GLB exports')
 } finally {
  await browser?.close()
  await new Promise((resolve,reject)=>server.httpServer.close(error=>error?reject(error):resolve()))

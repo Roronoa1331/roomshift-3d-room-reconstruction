@@ -1,0 +1,51 @@
+{
+  "name": "roomshift-3d-room-reconstruction",
+  "version": "0.1.0",
+  "description": "Local-first 3D room reconstruction toolkit and browser floor planner",
+  "scripts": {
+    "test": "npm run verify:assets && tsx scripts/layoutTests.ts",
+    "check": "tsc --noEmit",
+    "portable": "npm run verify:assets && node scripts/portable.mjs",
+    "models": "tsx scripts/build-scenes.ts",
+    "dev": "vite --host 127.0.0.1",
+    "build": "npm run verify:assets && npm run check && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "demo": "npm run models && node scripts/generate-demo.mjs && npm run notices && node scripts/assets-manifest.mjs --record",
+    "test:browser": "node scripts/smoke.mjs",
+    "notices": "node scripts/licenses.mjs",
+    "verify:assets": "node scripts/assets-manifest.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@react-three/fiber": "^9.8.2",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.181.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "playwright-core": "^1.66.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": "^22.22.0 || ^24.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Roronoa1331/roomshift-3d-room-reconstruction.git"
+  }
+}

@@ -1,0 +1,2 @@
+numpy==2.5.5
+pycolmap==4.2.1
